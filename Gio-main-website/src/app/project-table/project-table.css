@@ -34,8 +34,12 @@
     padding: 5px;
 }
 
-.project_table tr td:nth-child(1){
+.project_table tr td:nth-child(1),
+.project_table tr td:nth-child(5){
     width: 210px;
+}
+.project_table tr td:nth-child(2){
+    width: 510px;
 }
 
 .project_table tr:nth-child(n+3){
